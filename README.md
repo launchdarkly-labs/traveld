@@ -104,4 +104,4 @@ Article pages show a short **skeleton** until `useLDClient()` is defined, so use
 
 ---
 
-Built with [Next.js](https://nextjs.org/) (App Router), TypeScript, Tailwind CSS v4, and [`launchdarkly-react-client-sdk`](https://docs.launchdarkly.com/sdk/client-side/react/react-web).
+Built with [Next.js](https://nextjs.org/) (App Router), TypeScript, Tailwind CSS v4, and [`launchdarkly-react-client-sdk`](https://launchdarkly.com/docs/sdk/client-side/react/react-web?utm_source=github&utm_medium=sample_repo&utm_campaign=devrel&utm_term=growth&utm_content=traveld).
