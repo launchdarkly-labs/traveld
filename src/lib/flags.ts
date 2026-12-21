@@ -20,6 +20,8 @@ export const FLAG_KEYS = {
   redCreateAccountButton: "red-create-account-button",
   /** Boolean: show the "subscribe to updates" sign-up banner on the homepage. */
   homepageSignupBanner: "homepage-signup-banner",
+  /** Boolean: sitewide 2026 LaunchDarkly brand theme (bright blue/lime on black). */
+  ld2026Theme: "ld-2026-theme",
 } as const;
 
 /** Values must match LaunchDarkly variation payloads (snake_case recommended). */
@@ -39,6 +41,7 @@ export const DEFAULT_FLAGS: Record<string, unknown> = {
   [FLAG_KEYS.stickyTopNav]: false,
   [FLAG_KEYS.redCreateAccountButton]: false,
   [FLAG_KEYS.homepageSignupBanner]: false,
+  [FLAG_KEYS.ld2026Theme]: false,
 };
 
 /** Accepts LD string values plus common human labels if configured that way. */

@@ -16,6 +16,9 @@ export function LdContextIdentifyEffect() {
   useEffect(() => {
     if (!client || !ready || anonymousKey === "pending") return;
     const ctx = buildLdContext({ anonymousKey, user });
+    // LDProvider already initialized with this context (deferInitialization);
+    // only re-identify when the session actually changes (login, logout, new key).
+    if (JSON.stringify(client.getContext()) === JSON.stringify(ctx)) return;
     void client.identify(ctx).catch(() => {
       /* demo: never break UI */
     });

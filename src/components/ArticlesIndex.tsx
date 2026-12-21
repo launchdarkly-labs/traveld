@@ -106,7 +106,7 @@ function ArticlesIndexInner({ articles, tileLayout }: Props & { tileLayout: bool
             <button
               type="button"
               onClick={clearTags}
-              className="font-medium text-[var(--travel-sea)] underline-offset-2 hover:underline"
+              className="font-medium text-[var(--travel-accent-text)] underline-offset-2 hover:underline"
             >
               Clear
             </button>
@@ -120,7 +120,7 @@ function ArticlesIndexInner({ articles, tileLayout }: Props & { tileLayout: bool
           <button
             type="button"
             onClick={clearTags}
-            className="font-medium text-[var(--travel-sea)] underline-offset-2 hover:underline"
+            className="font-medium text-[var(--travel-accent-text)] underline-offset-2 hover:underline"
           >
             Reset filters
           </button>

@@ -344,7 +344,7 @@ function ArticleBody({
                           cta: "login",
                         })
                       }
-                      className="inline-flex items-center text-sm font-medium text-[var(--travel-sea)] underline underline-offset-2"
+                      className="inline-flex items-center text-sm font-medium text-[var(--travel-accent-text)] underline underline-offset-2"
                     >
                       {gateCopy.secondaryCta ?? "Log in"}
                     </Link>

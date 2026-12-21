@@ -133,7 +133,7 @@ function SiteHeaderInner({
             className="group flex shrink-0 items-baseline gap-0.5 font-semibold tracking-tight text-[var(--travel-ink)]"
           >
             <span>Trave</span>
-            <span className="bg-gradient-to-r from-[#9d8cff] to-[var(--travel-sea)] bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-[var(--travel-logo-from)] to-[var(--travel-logo-to)] bg-clip-text text-transparent">
               LD
             </span>
           </Link>

@@ -34,7 +34,7 @@ export function LoginView() {
         <CreateAccountLink
           href={signupHref}
           source="login_prompt"
-          className="font-medium text-[var(--travel-sea)] underline"
+          className="font-medium text-[var(--travel-accent-text)] underline"
         >
           Create an account
         </CreateAccountLink>

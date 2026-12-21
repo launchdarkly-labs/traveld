@@ -31,7 +31,7 @@ export function SignupView() {
       </div>
       <p className="mt-6 text-center text-sm text-[var(--travel-muted)]">
         Already have an account?{" "}
-        <Link href={loginHref} className="font-medium text-[var(--travel-sea)] underline">
+        <Link href={loginHref} className="font-medium text-[var(--travel-accent-text)] underline">
           Log in
         </Link>
       </p>

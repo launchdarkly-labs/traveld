@@ -132,7 +132,7 @@ function LdAdminPanelBody({
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="fixed top-4 right-4 z-[100] rounded-full border border-[var(--travel-border)] bg-[var(--travel-surface)] px-3 py-2 text-xs font-medium text-[var(--travel-ink)] shadow-lg shadow-black/40 transition hover:border-[var(--travel-sea)]/50 hover:text-[var(--travel-sea)]"
+        className="fixed top-4 right-4 z-[100] rounded-full border border-[var(--travel-border)] bg-[var(--travel-surface)] px-3 py-2 text-xs font-medium text-[var(--travel-ink)] shadow-lg shadow-black/40 transition hover:border-[var(--travel-sea)]/50 hover:text-[var(--travel-accent-text)]"
         aria-expanded={open}
         aria-controls="ld-admin-panel"
       >
@@ -163,7 +163,7 @@ function LdAdminPanelBody({
             {!ldEnabled ? (
               <p className="text-[var(--travel-muted)]">
                 No{" "}
-                <code className="text-[var(--travel-sea)]">
+                <code className="text-[var(--travel-accent-text)]">
                   NEXT_PUBLIC_LAUNCHDARKLY_CLIENT_SIDE_ID
                 </code>
                 . Flags and client context below are unavailable; session context
@@ -188,7 +188,7 @@ function LdAdminPanelBody({
               </p>
               <p className="mt-1 break-all text-[var(--travel-muted)]">
                 Anonymous key (localStorage, used as LD{" "}
-                <code className="text-[var(--travel-sea)]">key</code> when logged out):{" "}
+                <code className="text-[var(--travel-accent-text)]">key</code> when logged out):{" "}
                 <span className="font-mono text-[var(--travel-ink)]">{anonymousKey}</span>
               </p>
               <button
@@ -202,7 +202,7 @@ function LdAdminPanelBody({
               {user ? (
                 <p className="mt-2 text-[var(--travel-muted)]">
                   While signed in, LD context uses your account{" "}
-                  <code className="text-[var(--travel-sea)]">key</code> (
+                  <code className="text-[var(--travel-accent-text)]">key</code> (
                   <span className="font-mono">{user.id}</span>). Regenerate the
                   anonymous key for the next time you log out, or log out now to
                   evaluate as a fresh anonymous user.
@@ -245,10 +245,10 @@ function LdAdminPanelBody({
                   </button>
                 </div>
                 <p className="mt-1 text-[10px] text-[var(--travel-muted)]">
-                  From <code className="text-[var(--travel-sea)]">variationDetail()</code> — each
-                  flag includes <code className="text-[var(--travel-sea)]">reason</code> (when LD
+                  From <code className="text-[var(--travel-accent-text)]">variationDetail()</code> — each
+                  flag includes <code className="text-[var(--travel-accent-text)]">reason</code> (when LD
                   returns it). Experiment exposure is{" "}
-                  <code className="text-[var(--travel-sea)]">reason.inExperiment</code>.
+                  <code className="text-[var(--travel-accent-text)]">reason.inExperiment</code>.
                 </p>
                 {experimentSummary ? (
                   <p className="mt-1 font-mono text-[10px] text-[var(--travel-ink)]/90">
@@ -283,7 +283,7 @@ function LdAdminPanelBody({
                   {[...events].reverse().map((e, i) => (
                     <li key={`${e.at}-${e.name}-${i}`}>
                       <span className="text-[var(--travel-muted)]">{formatTime(e.at)}</span>{" "}
-                      <span className="text-[var(--travel-sea)]">{e.name}</span>
+                      <span className="text-[var(--travel-accent-text)]">{e.name}</span>
                       {e.data && Object.keys(e.data).length > 0 ? (
                         <span className="text-[var(--travel-muted)]">
                           {" "}

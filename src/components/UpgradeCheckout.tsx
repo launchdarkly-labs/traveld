@@ -25,7 +25,7 @@ function UpgradeCheckoutNoLd() {
     return (
       <p className="text-sm text-[var(--travel-muted)]">
         Please{" "}
-        <a className="font-medium text-[var(--travel-sea)] underline" href="/login">
+        <a className="font-medium text-[var(--travel-accent-text)] underline" href="/login">
           log in
         </a>{" "}
         before upgrading.
@@ -97,7 +97,7 @@ function UpgradeCheckoutWithLd() {
     return (
       <p className="text-sm text-[var(--travel-muted)]">
         Please{" "}
-        <a className="font-medium text-[var(--travel-sea)] underline" href="/login">
+        <a className="font-medium text-[var(--travel-accent-text)] underline" href="/login">
           log in
         </a>{" "}
         before upgrading.

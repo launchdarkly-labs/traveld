@@ -12,14 +12,71 @@
   --travel-border: #262b3d;
   --travel-input: #0b0d14;
   --travel-glow: rgba(110, 92, 255, 0.35);
+  /* Accent used as text/link color. Split from --travel-sea so a theme can keep a
+     saturated accent for fills while using a lighter, AA-contrast shade for text. */
+  --travel-accent-text: var(--travel-sea);
   --background: var(--travel-bg);
   --foreground: var(--travel-ink);
+
+  /* Brand moments that used to be hardcoded; values match the original markup exactly. */
+  --travel-bg-glow-1: rgba(110, 92, 255, 0.14);
+  --travel-bg-glow-2: rgba(78, 120, 255, 0.06);
+  --travel-hero-from: #1e1048;
+  --travel-hero-via: var(--travel-sea-deep);
+  --travel-hero-to: #0a1628;
+  --travel-hero-blob: color-mix(in oklab, #3d5eff 20%, transparent);
+  --travel-eyebrow: color-mix(in oklab, #fff 75%, transparent);
+  --travel-cta-bg: #fff;
+  --travel-cta-bg-hover: color-mix(in oklab, #fff 95%, transparent);
+  --travel-cta-ink: #14101f;
+  --travel-logo-from: #9d8cff;
+  --travel-logo-to: var(--travel-sea);
+  --travel-font-display: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --travel-font-body: var(--font-geist-sans);
+}
+
+/*
+ * 2026 LaunchDarkly brand theme. Gated on the `ld-2026-theme` flag:
+ * ThemeFlagEffect sets data-theme="ld-2026" on <html> only when the flag is on,
+ * so nothing below applies while the flag is off.
+ * Values come from the LaunchPad design system (dark theme): page black-950,
+ * surfaces gray-950/900, borders gray-700, text gray-0/400, brand blue #405bff
+ * (dark #2a3ba6), brand lime #ddff46, Sora display with Inter body.
+ */
+:root[data-theme="ld-2026"] {
+  --travel-bg: #07080c;
+  --travel-surface: #181a1f;
+  --travel-ink: #f7f9fb;
+  --travel-muted: #898e94;
+  --travel-sea: #405bff;
+  --travel-sea-deep: #2a3ba6;
+  --travel-sand: #23252a;
+  --travel-border: #3f454c;
+  --travel-input: #0f1115;
+  --travel-glow: rgba(64, 91, 255, 0.4);
+  --travel-accent-text: #7084ff; /* brand-blue-light: 5.3:1 on surface, 6.2:1 on page */
+
+  --travel-bg-glow-1: rgba(64, 91, 255, 0.18);
+  --travel-bg-glow-2: rgba(221, 255, 70, 0.05);
+  --travel-hero-from: #0b144d;
+  --travel-hero-via: #2a3ba6;
+  --travel-hero-to: #07080c;
+  --travel-hero-blob: color-mix(in oklab, #ddff46 22%, transparent);
+  --travel-eyebrow: #ddff46;
+  --travel-cta-bg: #ddff46;
+  --travel-cta-bg-hover: #edff9e;
+  --travel-cta-ink: #07080c;
+  --travel-logo-from: #ddff46;
+  --travel-logo-to: #7084ff;
+  --travel-font-display: var(--font-sora), system-ui, sans-serif;
+  --travel-font-body: var(--font-inter);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--travel-font-body);
+  --font-serif: var(--travel-font-display);
   --font-mono: var(--font-geist-mono);
 }
 
@@ -27,14 +84,14 @@ body {
   min-height: 100vh;
   background-color: var(--travel-bg);
   background-image:
-    radial-gradient(ellipse 100% 60% at 50% -15%, rgba(110, 92, 255, 0.14), transparent 55%),
-    radial-gradient(ellipse 50% 40% at 100% 0%, rgba(78, 120, 255, 0.06), transparent 45%);
+    radial-gradient(ellipse 100% 60% at 50% -15%, var(--travel-bg-glow-1), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, var(--travel-bg-glow-2), transparent 45%);
   color: var(--travel-ink);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--travel-font-body), system-ui, sans-serif;
 }
 
 ::selection {
-  background: rgba(110, 92, 255, 0.35);
+  background: var(--travel-glow);
   color: var(--travel-ink);
 }
 
@@ -56,5 +113,5 @@ code {
   border-radius: 0.35rem;
   background: var(--travel-input);
   border: 1px solid var(--travel-border);
-  color: var(--travel-sea);
+  color: var(--travel-accent-text);
 }

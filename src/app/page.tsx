@@ -11,16 +11,16 @@ export default function Home() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-14">
       <SubscribeBanner />
-      <section className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#1e1048] via-[var(--travel-sea-deep)] to-[#0a1628] p-10 text-white shadow-[0_0_60px_-12px_var(--travel-glow)]">
+      <section className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[var(--travel-hero-from)] via-[var(--travel-hero-via)] to-[var(--travel-hero-to)] p-10 text-white shadow-[0_0_60px_-12px_var(--travel-glow)]">
         <div
           className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[var(--travel-sea)]/25 blur-3xl"
           aria-hidden
         />
         <div
-          className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-96 rounded-full bg-[#3d5eff]/20 blur-3xl"
+          className="pointer-events-none absolute -bottom-24 left-1/3 h-48 w-96 rounded-full bg-[var(--travel-hero-blob)] blur-3xl"
           aria-hidden
         />
-        <p className="relative text-sm font-medium uppercase tracking-widest text-white/75">
+        <p className="relative text-sm font-medium uppercase tracking-widest text-[var(--travel-eyebrow)]">
           Curated travel guides
         </p>
         <h1 className="relative mt-3 max-w-2xl font-serif text-4xl font-semibold leading-tight sm:text-5xl">
@@ -29,7 +29,7 @@ export default function Home() {
         <div className="relative mt-8 flex flex-wrap gap-3">
           <Link
             href="/articles"
-            className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-[#14101f] shadow-lg transition hover:bg-white/95"
+            className="rounded-full bg-[var(--travel-cta-bg)] px-5 py-2.5 text-sm font-semibold text-[var(--travel-cta-ink)] shadow-lg transition hover:bg-[var(--travel-cta-bg-hover)]"
           >
             Browse articles
           </Link>
